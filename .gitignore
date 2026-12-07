@@ -50,3 +50,6 @@ devenv.local.yaml
 
 # pre-commit
 .pre-commit-config.yaml
+
+# Course starter files (brief, rubric, commands, sample): kept local
+STARTER/
